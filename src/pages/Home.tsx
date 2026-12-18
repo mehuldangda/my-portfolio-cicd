@@ -778,10 +778,10 @@ export default function Index() {
               Start a conversation <ArrowRight size={16} />
             </a>
           </div>
-          <div className="md:col-span-7">
+          <div className="min-w-0 md:col-span-7">
             <a
               href={LINKS.email}
-              className="email-link group block break-words font-display text-[12vw] font-extrabold leading-[0.95] tracking-[-0.04em] hover:text-accent transition sm:text-[8vw] md:text-[5.5vw]"
+              className="email-link group inline-block max-w-full whitespace-nowrap font-display text-[clamp(1.25rem,6.2vw,2.75rem)] font-extrabold leading-[0.95] tracking-[-0.04em] hover:text-accent transition md:text-[clamp(1.75rem,3.8vw,3.25rem)]"
               aria-label="Email Mehul Dangda"
             >
               {LINKS.emailPlain}
