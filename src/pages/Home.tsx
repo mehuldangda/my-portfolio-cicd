@@ -25,6 +25,7 @@ import {
   Sparkles,
   Download,
   Globe,
+  Database,
 } from "lucide-react";
 
 const LINKS = {
@@ -47,55 +48,85 @@ const NAV = [
 ];
 
 const MARQUEE = [
-  "Machine Learning",
-  "B.Tech Information Technology",
-  "Python & Scikit-learn",
-  "Streamlit & NLP",
+  "ML, NLP & RAG Systems",
+  "B.Tech IT (Honours)",
+  "Python · FastAPI · Scikit-learn",
+  "LangChain · FAISS · Streamlit",
   "Data Structures & Algorithms",
+  "Data Science Intern · AvikaSoft",
   "Top 5 · JECRC Health Hackathon",
   "2× NPTEL Star Performer",
   "Certified SOC Analyst (CSA)",
   "Open to Opportunities",
-  "Continuous Learner",
 ];
 
 const PROJECTS = [
   {
     no: "01",
-    title: "DiagnoWise",
-    role: "ML · Disease Prediction & Decision Support",
-    year: "2025",
-    desc: "ML-based disease prediction and clinical decision-support system evaluating 130+ symptoms across 41 disease categories using Random Forest, Decision Tree, and Gradient Boosting (~92% accuracy). Features a top-3 differential diagnosis workflow, specialist recommendations, and precautions deployed via Streamlit.",
-    tech: ["Python", "Scikit-learn", "Pandas", "Streamlit"],
-    live: "https://diagnowise-ml.streamlit.app/",
-    repo: "https://github.com/mehuldangda/DiagnoWise-symptom-based-disease-prediction-system",
+    title: "SchemeSaathi",
+    role: "Full-Stack & RAG · Eligibility & Document Q&A",
+    year: "2026",
+    desc: "Full-stack web application (FastAPI, Streamlit, SQLite) to discover eligibility across 19 Central and Rajasthan schemes via a deterministic rule-based engine (PASS/FAIL/UNKNOWN) and tailored document checklists. Features a RAG pipeline over 33 official PDFs with Sentence Transformers, FAISS, and Groq API returning answers with source-page citations.",
+    tech: ["Python", "FastAPI", "Streamlit", "LangChain", "FAISS", "Groq API", "SQLite"],
+    live: "https://schemesaathi-rag.streamlit.app/",
+    repo: "https://github.com/mehuldangda/SchemeSaathi",
   },
   {
     no: "02",
     title: "ResumeIQ",
-    role: "NLP · Resume Screening & Candidate Matching",
+    role: "NLP & ML · Resume Screening & Job Matching",
     year: "2026",
-    desc: "NLP-powered resume screening and job-matching system trained on 2,400+ resumes across 8+ professional categories. Employs TF-IDF vectorization and cosine similarity for candidate ranking, a Logistic Regression classifier achieving ~89% accuracy, automated skill-gap analysis, and Streamlit dashboard.",
-    tech: ["Python", "NLP", "TF-IDF", "Scikit-learn", "Streamlit"],
+    desc: "NLP-based resume screening and job-matching system that extracts skills and ranks resumes against job descriptions. Trained a Logistic Regression model on TF-IDF, cosine-similarity, and matching features achieving 85.2% test accuracy on unseen job roles (600-pair synthetic benchmark), with skill-gap analysis and job recommendations across 14 role profiles.",
+    tech: ["Python", "NLP", "TF-IDF", "Scikit-learn", "NLTK", "Streamlit"],
     live: "https://resumeiq-nlp.streamlit.app/",
-    repo: "https://github.com/mehuldangda/ResumeIQ-nlp-based-resume-screening-job-matching-system",
+    repo: "https://github.com/mehuldangda/ResumeIQ",
+  },
+  {
+    no: "03",
+    title: "DiagnoWise",
+    role: "ML · Disease Prediction & Decision Support",
+    year: "2025",
+    desc: "ML-based disease prediction and clinical decision-support system comparing 4 classifiers (Decision Tree, Random Forest, Gradient Boosting, Naive Bayes) with hyperparameter tuning on a 4,900+ record Kaggle dataset (~92% accuracy). Indexes 130+ symptoms across 41 disease categories in 7 clinical domains with real-time predictions, top-3 differential diagnoses, precautions, specialist suggestions, and PDF reports via Streamlit.",
+    tech: ["Python", "Pandas", "NumPy", "Scikit-learn", "Streamlit"],
+    live: "https://diagnowise-ml.streamlit.app/",
+    repo: "https://github.com/mehuldangda/DiagnoWise-ML",
   },
 ];
 
 const STACK = [
   { icon: Code2, label: "Programming Languages", items: ["Python", "C++", "SQL"] },
   {
+    icon: Sparkles,
+    label: "AI/ML & GenAI",
+    items: [
+      "Machine Learning",
+      "NLP",
+      "LLMs",
+      "RAG",
+      "TF-IDF",
+      "FAISS",
+      "LangChain",
+      "Sentence Transformers",
+      "Prompt Engineering",
+      "Groq API",
+    ],
+  },
+  {
     icon: Brain,
-    label: "Libraries & Frameworks",
-    items: ["Scikit-learn", "NumPy", "Pandas", "Matplotlib", "Streamlit"],
+    label: "Frameworks & Libraries",
+    items: ["FastAPI", "Streamlit", "Scikit-learn", "NumPy", "Pandas", "Matplotlib", "NLTK"],
+  },
+  { icon: Database, label: "Databases", items: ["MySQL", "SQLite"] },
+  {
+    icon: Wrench,
+    label: "Developer Tools",
+    items: ["Git", "GitHub", "Jupyter Notebook"],
   },
   {
     icon: Layers,
     label: "CS Fundamentals",
-    items: ["Data Structures & Algorithms", "Object-Oriented Programming", "DBMS"],
+    items: ["Data Structures & Algorithms", "Object-Oriented Programming (OOP)", "DBMS"],
   },
-  { icon: Wrench, label: "Tools & Platforms", items: ["Git", "GitHub", "Jupyter Notebook"] },
-  { icon: Sparkles, label: "Databases & Core", items: ["MySQL", "Machine Learning", "NLP"] },
 ];
 
 const SOFT_SKILLS = [
@@ -116,7 +147,7 @@ const ACHIEVEMENTS = [
   {
     emoji: "🌟",
     title: "2× NPTEL Star for Academic Excellence",
-    desc: "Recognized as a 2× NPTEL Star for outstanding performance across multiple certification programs, earning additional credits toward B.Tech Honours.",
+    desc: "Recognized as a 2× NPTEL Star for outstanding performance across certification programs, earning additional credits toward B.Tech Honours.",
   },
   {
     emoji: "🛡️",
@@ -130,13 +161,13 @@ const ACHIEVEMENTS = [
   },
   {
     emoji: "🎓",
-    title: "8.07 CGPA · Academic Consistency",
+    title: "8.16 CGPA · Academic Consistency",
     desc: "Consistently maintaining strong academic standing throughout B.Tech in Information Technology (Honours) at SKIT Jaipur.",
   },
   {
     emoji: "🚀",
-    title: "End-to-End ML Applications",
-    desc: "Hands-on experience building and deploying end-to-end ML/NLP applications, including DiagnoWise (~92% accuracy) and ResumeIQ (~89% accuracy).",
+    title: "3 Deployed ML, NLP & RAG Apps",
+    desc: "Built and deployed end-to-end Python applications: SchemeSaathi (RAG over 33 official PDFs), ResumeIQ (85.2% unseen-role test accuracy), and DiagnoWise (~92% accuracy).",
   },
 ];
 
@@ -145,7 +176,19 @@ const EXPERIENCE = [
     role: "Data Science Intern",
     org: "AvikaSoft",
     when: "May 2026 – Jul 2026",
-    note: "Developed a Customer Churn Prediction model using Python, Pandas, NumPy, and Scikit-learn on 10,000+ customer records. Performed data preprocessing and feature engineering, handling missing values, outliers, and categorical features. Trained and compared 4+ classification models (Random Forest, Decision Tree, Logistic Regression, Naive Bayes) with GridSearchCV hyperparameter tuning.",
+    note: "Built a Customer Churn Prediction model on 10,000+ records using Python, Pandas, and NumPy, handling missing values, outliers, and data inconsistencies. Optimized Scikit-learn models using k-fold cross-validation and GridSearchCV hyperparameter tuning, improving predictive performance by 10–15%. Conducted EDA with Matplotlib visualizations and standardized reproducible ML workflows by documenting preprocessing pipelines and evaluation benchmarks.",
+  },
+  {
+    role: "Python Developer Intern",
+    org: "EN Softwares and Solutions · Hybrid",
+    when: "May 2025 – Jul 2025",
+    note: "Worked on data processing and automation in Python, applying core programming concepts alongside NumPy and Pandas for data manipulation, cleaning, and preprocessing. Developed modular scripts to automate repetitive data and file-processing tasks, improving workflow efficiency.",
+  },
+  {
+    role: "UI/UX & Graphic Designer",
+    org: "Stealth Startup · Hybrid",
+    when: "Feb 2025 – Apr 2025",
+    note: "Crafted intuitive UI/UX designs, wireframes, high-fidelity interfaces, and visual assets for a travel-focused healthcare platform. Collaborated with the founding team to align product requirements with user-centered design solutions while adhering to confidentiality protocols.",
   },
 ];
 
@@ -253,8 +296,8 @@ export default function Index() {
 
           <div className="fade-up tilt glass relative mx-auto mt-10 w-full max-w-md rounded-3xl p-5 shadow-2xl">
             <div className="mb-4 flex items-center justify-between text-[11px] uppercase tracking-[0.2em] text-muted-foreground">
-              <span>B.Tech IT Undergrad</span>
-              <span>Machine Learning</span>
+              <span>B.Tech IT (Honours)</span>
+              <span>ML · NLP · RAG</span>
             </div>
             <div className="relative mx-auto aspect-square w-full overflow-hidden rounded-full ring-1 ring-foreground/10">
               <img
@@ -294,14 +337,16 @@ export default function Index() {
         {/* INTRO LINE */}
         <section className="mx-auto max-w-5xl px-6 py-28">
           <p className="fade-up font-display text-3xl font-medium leading-[1.2] tracking-tight sm:text-5xl md:text-6xl">
-            <span className="text-muted-foreground">I&apos;m a </span>
+            <span className="text-muted-foreground">I&apos;m a final-year </span>
             <span className="font-serif italic text-accent">B.Tech IT</span>
-            <span className="text-muted-foreground"> student at SKIT Jaipur, exploring </span>
-            <span className="font-serif italic text-accent">Machine Learning</span>
             <span className="text-muted-foreground">
               {" "}
-              and software development — building intelligent applications that solve real-world
-              problems.
+              student at SKIT Jaipur, building end-to-end{" "}
+            </span>
+            <span className="font-serif italic text-accent">ML, NLP &amp; RAG</span>
+            <span className="text-muted-foreground">
+              {" "}
+              applications in Python — turning data and AI into reliable, deployed systems.
             </span>
           </p>
         </section>
@@ -322,25 +367,28 @@ export default function Index() {
             <div className="md:col-span-7">
               <div className="fade-up space-y-5 text-[17px] leading-relaxed text-muted-foreground">
                 <p>
-                  I&apos;m an Information Technology undergraduate at Swami Keshvanand Institute of
-                  Technology (SKIT), Jaipur with a strong foundation in Data Structures &amp;
-                  Algorithms, OOP, DBMS, and SQL. My core focus lies at the intersection of Machine
-                  Learning and Software Development.
+                  I&apos;m a final-year B.Tech Information Technology (Honours) undergraduate at
+                  Swami Keshvanand Institute of Technology (SKIT), Jaipur (8.16 CGPA) with strong
+                  fundamentals in Data Structures &amp; Algorithms, OOP, DBMS, and SQL.
                 </p>
                 <p>
-                  I have hands-on experience building and deploying end-to-end ML/NLP systems
-                  including <span className="text-foreground">DiagnoWise</span> (~92% accuracy) and{" "}
-                  <span className="text-foreground">ResumeIQ</span> (~89% accuracy), alongside
-                  completing a Data Science internship at{" "}
-                  <span className="text-foreground">AvikaSoft</span> focused on customer churn
-                  prediction and model optimization.
+                  I build and deploy end-to-end ML, NLP, and RAG applications in Python — including{" "}
+                  <span className="text-foreground">SchemeSaathi</span> (full-stack eligibility
+                  &amp; RAG over 33 official PDFs),{" "}
+                  <span className="text-foreground">ResumeIQ</span> (85.2% test accuracy on unseen
+                  job roles), and <span className="text-foreground">DiagnoWise</span> (~92% accuracy
+                  across 130+ symptoms), alongside completing a Data Science internship at{" "}
+                  <span className="text-foreground">AvikaSoft</span> on 10,000+ customer records and
+                  earlier internships in Python development and UI/UX design.
                 </p>
                 <p>
-                  Beyond coursework, I am recognized as a{" "}
-                  <span className="text-foreground">2× NPTEL Star</span> for academic excellence, a
-                  Top 5 finalist at the JECRC Health Hackathon, and hold an{" "}
+                  Beyond engineering, I&apos;m recognized as a{" "}
+                  <span className="text-foreground">2× NPTEL Star</span>, secured Top 5 among 80+
+                  teams at the JECRC Health Hackathon, led design initiatives and UI/UX workshops
+                  for 100+ students as Graphics Lead at SKIT&apos;s Science &amp; Technology Club,
+                  and earned the{" "}
                   <span className="text-foreground">EC-Council Certified SOC Analyst (CSA)</span>{" "}
-                  credential.
+                  credential (91/100).
                 </p>
               </div>
             </div>
@@ -474,7 +522,7 @@ export default function Index() {
           </h2>
           <div className="mt-10 divide-y divide-foreground/10 border-y border-foreground/10">
             {EXPERIENCE.map((e) => (
-              <div key={e.role} className="fade-up grid grid-cols-12 gap-4 py-8">
+              <div key={`${e.role}-${e.org}`} className="fade-up grid grid-cols-12 gap-4 py-8">
                 <div className="col-span-12 sm:col-span-2 font-mono text-xs text-muted-foreground">
                   {e.when}
                 </div>
@@ -547,7 +595,7 @@ export default function Index() {
                   Swami Keshvanand Institute of Technology (SKIT), Jaipur
                 </h3>
                 <div className="text-sm">B.Tech in Information Technology (Honours)</div>
-                <div className="mt-1 text-xs text-muted-foreground">CGPA: 8.07 / 10</div>
+                <div className="mt-1 text-xs text-muted-foreground">CGPA: 8.16 / 10</div>
 
                 <div className="mt-5 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
                   Relevant Coursework
