@@ -64,10 +64,10 @@ const PROJECTS = [
   {
     no: "01",
     title: "SchemeSaathi",
-    role: "Full-Stack & RAG · Eligibility & Document Q&A",
+    role: "Full-Stack & RAG · Scheme Assistance & Document Q&A",
     year: "2026",
-    desc: "Full-stack web application (FastAPI, Streamlit, SQLite) to discover eligibility across 19 Central and Rajasthan schemes via a deterministic rule-based engine (PASS/FAIL/UNKNOWN) and tailored document checklists. Features a RAG pipeline over 33 official PDFs with Sentence Transformers, FAISS, and Groq API returning answers with source-page citations.",
-    tech: ["Python", "FastAPI", "Streamlit", "LangChain", "FAISS", "Groq API", "SQLite"],
+    desc: "Built a scheme-assistance platform (FastAPI, Streamlit, SQLite) covering 19 government schemes, enabling users to discover schemes and ask scheme-related questions. Processed 33 official PDFs into 1,434 text chunks using PyMuPDF and LangChain with Sentence Transformers embeddings in FAISS, and implemented a Groq API RAG pipeline for source-grounded responses (9/9 Hit@5 on a 9-query internal test).",
+    tech: ["Python", "FastAPI", "Streamlit", "SQLite", "LangChain", "FAISS", "Groq API"],
     live: "https://schemesaathi-rag.streamlit.app/",
     repo: "https://github.com/mehuldangda/SchemeSaathi",
   },
@@ -76,8 +76,8 @@ const PROJECTS = [
     title: "ResumeIQ",
     role: "NLP & ML · Resume Screening & Job Matching",
     year: "2026",
-    desc: "NLP-based resume screening and job-matching system that extracts skills and ranks resumes against job descriptions. Trained a Logistic Regression model on TF-IDF, cosine-similarity, and matching features achieving 85.2% test accuracy on unseen job roles (600-pair synthetic benchmark), with skill-gap analysis and job recommendations across 14 role profiles.",
-    tech: ["Python", "NLP", "TF-IDF", "Scikit-learn", "NLTK", "Streamlit"],
+    desc: "Developed an NLP-based resume screening and job-matching system to extract candidate skills and evaluate resumes against job descriptions. Applied TF-IDF, cosine similarity, and Logistic Regression to classify resume–job matches, achieving 85.2% test accuracy on unseen job roles (600-pair synthetic benchmark), with skill-gap analysis and role recommendations across 14 job profiles.",
+    tech: ["Python", "NLP", "TF-IDF", "Scikit-learn", "Streamlit"],
     live: "https://resumeiq-nlp.streamlit.app/",
     repo: "https://github.com/mehuldangda/ResumeIQ",
   },
@@ -176,7 +176,7 @@ const EXPERIENCE = [
     role: "Data Science Intern",
     org: "AvikaSoft",
     when: "May 2026 – Jul 2026",
-    note: "Built a Customer Churn Prediction model on 10,000+ records using Python, Pandas, and NumPy, handling missing values, outliers, and data inconsistencies. Optimized Scikit-learn models using k-fold cross-validation and GridSearchCV hyperparameter tuning, improving predictive performance by 10–15%. Conducted EDA with Matplotlib visualizations and standardized reproducible ML workflows by documenting preprocessing pipelines and evaluation benchmarks.",
+    note: "Preprocessed and validated 10,000+ customer records using Python, Pandas, and NumPy, handling missing values, outliers, and data inconsistencies to prepare datasets for machine learning. Conducted Exploratory Data Analysis (EDA) and created Matplotlib visualizations to identify customer churn patterns, data trends, and feature relationships. Trained and evaluated Scikit-learn classification models using k-fold cross-validation and GridSearchCV for model comparison and hyperparameter tuning.",
   },
   {
     role: "Python Developer Intern",
@@ -373,8 +373,8 @@ export default function Index() {
                 </p>
                 <p>
                   I build and deploy end-to-end ML, NLP, and RAG applications in Python — including{" "}
-                  <span className="text-foreground">SchemeSaathi</span> (full-stack eligibility
-                  &amp; RAG over 33 official PDFs),{" "}
+                  <span className="text-foreground">SchemeSaathi</span> (full-stack scheme
+                  assistance &amp; RAG over 33 official PDFs),{" "}
                   <span className="text-foreground">ResumeIQ</span> (85.2% test accuracy on unseen
                   job roles), and <span className="text-foreground">DiagnoWise</span> (~92% accuracy
                   across 130+ symptoms), alongside completing a Data Science internship at{" "}
